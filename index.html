@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fredrik Moen</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased selection:bg-gray-200 selection:text-gray-900">
+
+  <!-- Simple Sticky Top Navigation Menu -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+    <nav class="max-w-3xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <a href="#about" class="text-base font-semibold tracking-tight text-gray-900 hover:text-gray-600 transition-colors">
+        Fredrik Moen
+      </a>
+      <ul class="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-gray-600">
+        <li><a href="#about" class="hover:text-gray-900 transition-colors">About</a></li>
+        <li><a href="#experience" class="hover:text-gray-900 transition-colors">Experience</a></li>
+        <li><a href="#projects" class="hover:text-gray-900 transition-colors">Projects</a></li>
+        <li><a href="#skills" class="hover:text-gray-900 transition-colors">Skills</a></li>
+        <li><a href="#education" class="hover:text-gray-900 transition-colors">Education</a></li>
+        <li><a href="#interests" class="hover:text-gray-900 transition-colors">Interests</a></li>
+        <li><a href="#contact" class="hover:text-gray-900 transition-colors">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-3xl mx-auto px-6 py-12 sm:py-16 space-y-16">
+
+    <!-- About / Header Section -->
+    <section id="about" class="scroll-mt-24 flex flex-col sm:flex-row items-center sm:items-start gap-8">
+      <div class="shrink-0">
+        <img 
+          src="photo.jpg" 
+          alt="Fredrik Moen" 
+          onerror="this.onerror=null;this.src='https://placehold.co/300x300/f3f4f6/374151?text=FM';"
+          class="w-32 h-32 sm:w-36 sm:h-36 rounded-full object-cover border border-gray-200 shadow-sm"
+        >
+      </div>
+      <div class="text-center sm:text-left space-y-3">
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900">
+          Fredrik Moen
+        </h1>
+        <p class="text-base sm:text-lg text-gray-600 font-normal">
+          Bachelor of Science in Finance Student &amp; NCAA Division 1 Student Athlete
+        </p>
+        <p class="text-sm text-gray-500">
+          Sarpsborg, Norway &bull; University of Massachusetts Lowell, MA, USA
+        </p>
+        <p class="text-sm sm:text-base text-gray-700 leading-relaxed pt-2">
+          Finance student at the Manning School of Business, University of Massachusetts Lowell, and NCAA Division I Men's Soccer student athlete. Experienced in high-responsibility institutional environments, youth education, and elite competitive athletics.
+        </p>
+      </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <!-- Experience Section -->
+    <section id="experience" class="scroll-mt-24 space-y-8">
+      <h2 class="text-xl font-semibold tracking-tight text-gray-900">
+        Experience
+      </h2>
+
+      <div class="space-y-8">
+        <!-- Role 1: Halden Prison -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="text-base font-semibold text-gray-900">Correctional Officer - Seasonal</h3>
+              <p class="text-sm font-medium text-gray-600">Halden Prison</p>
+            </div>
+            <span class="text-sm text-gray-500 shrink-0">June 2025 &ndash; August 2025</span>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li>Worked as a summer correctional officer in a high-security prison environment</li>
+            <li>Supported daily operations by maintaining safety, structure, and routines within assigned units</li>
+            <li>Communicated professionally with inmates and staff in situations requiring calm judgment and composure</li>
+            <li>Followed strict security procedures, confidentiality requirements, and institutional protocols</li>
+            <li>Developed strong situational awareness, emotional control, and accountability in a high-responsibility setting</li>
+          </ul>
+        </div>
+
+        <!-- Role 2: Primary School -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="text-base font-semibold text-gray-900">Assistant Teacher - Seasonal (1st - 7th grade)</h3>
+              <p class="text-sm font-medium text-gray-600">Primary School - Hornnes Barne &amp; Ungdomsskole</p>
+            </div>
+            <span class="text-sm text-gray-500 shrink-0">January 2024 &ndash; June 2025</span>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li>Assisted teachers with classroom management and student support</li>
+            <li>Developed communication, patience, and responsibility when working with children</li>
+            <li>Supported structured learning and daily planning</li>
+          </ul>
+        </div>
+
+        <!-- Role 3: UML Men's Soccer -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="text-base font-semibold text-gray-900">NCAA Division 1 Student Athlete</h3>
+              <p class="text-sm font-medium text-gray-600">UML Men's Soccer &bull; University of Massachusetts Lowell Activities</p>
+            </div>
+            <span class="text-sm text-gray-500 shrink-0">August 2024 &ndash; Expected 2028</span>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li>Competing at NCAA Division I, representing UML in the America East Conference</li>
+            <li>Develop discipline, time management and performance under pressure</li>
+            <li>Strengthen communication skills, working closely with teammates and staff in highly professional environment</li>
+          </ul>
+        </div>
+
+        <!-- Role 4: Sarpsborg 08 -->
+        <div class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <div>
+              <h3 class="text-base font-semibold text-gray-900">Football Player</h3>
+              <p class="text-sm font-medium text-gray-600">Sarpsborg 08 &bull; Professional Experience</p>
+            </div>
+            <span class="text-sm text-gray-500 shrink-0">January 2016 &ndash; August 2024</span>
+          </div>
+          <ul class="list-disc list-outside ml-5 space-y-1.5 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <li>Spent nearly a decade in one of Norway's top professional club academies</li>
+            <li>Progressed through elite youth levels and earned the opportunity to train with the first team</li>
+            <li>Developed strong consistency, focus, adaptability, and teamwork in a professional setting</li>
+            <li>Learned to perform under pressure and continuously improve in a result-driven environment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <!-- Projects Section -->
+    <section id="projects" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-gray-900">
+        Projects
+      </h2>
+      <div class="rounded-lg border border-gray-100 bg-gray-50/50 p-5">
+        <p class="text-sm sm:text-base text-gray-600">
+          Academic and financial modeling coursework projects in progress as part of the Bachelor of Science in Finance curriculum (Financial Modeling &amp; Capital Budgeting).
+        </p>
+      </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <!-- Skills Section -->
+    <section id="skills" class="scroll-mt-24 space-y-6">
+      <h2 class="text-xl font-semibold tracking-tight text-gray-900">
+        Skills &amp; Certificates
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <!-- Computer Skills -->
+        <div class="rounded-lg border border-gray-100 p-4 space-y-2">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-gray-500">Computer</h3>
+          <p class="text-sm sm:text-base text-gray-800">
+            Excel (Financial Modeling, Capital Budgeting)
+          </p>
+        </div>
+
+        <!-- Certificates -->
+        <div class="rounded-lg border border-gray-100 p-4 space-y-2">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-gray-500">Certificates</h3>
+          <ul class="text-sm sm:text-base text-gray-800 space-y-1">
+            <li>Google AI Essentials</li>
+            <li>Bloomberg Market Concepts (expected spring 2026)</li>
+          </ul>
+        </div>
+
+        <!-- Languages -->
+        <div class="rounded-lg border border-gray-100 p-4 space-y-2">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-gray-500">Languages</h3>
+          <ul class="text-sm sm:text-base text-gray-800 space-y-1">
+            <li>Norwegian: Native language</li>
+            <li>English: Professional proficiency</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <!-- Education Section -->
+    <section id="education" class="scroll-mt-24 space-y-6">
+      <h2 class="text-xl font-semibold tracking-tight text-gray-900">
+        Education
+      </h2>
+
+      <div class="space-y-6">
+        <!-- UMass Lowell -->
+        <div class="space-y-1">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <h3 class="text-base font-semibold text-gray-900">University of Massachusetts Lowell, MA, USA</h3>
+            <span class="text-sm text-gray-500 shrink-0">January 2026 &ndash; Expected 2028</span>
+          </div>
+          <p class="text-sm font-medium text-gray-700">Manning School of Business</p>
+          <p class="text-sm text-gray-700">Bachelor of Science in Finance, Cumulative GPA: 3.95 / 4.00 (4.94/5.00)</p>
+        </div>
+
+        <!-- Quinnipiac University -->
+        <div class="space-y-1">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <h3 class="text-base font-semibold text-gray-900">Quinnipiac University, Hamden, CT, USA</h3>
+            <span class="text-sm text-gray-500 shrink-0">August 2024 &ndash; December 2025</span>
+          </div>
+          <p class="text-sm font-medium text-gray-700">School of Business</p>
+          <p class="text-sm text-gray-700">Bachelor of Science in Finance, Cumulative GPA: 3.95/4.00 / (4.94/5.00)</p>
+          <p class="text-sm text-gray-600 pt-0.5">
+            <span class="font-medium text-gray-800">Honors:</span> Dean's List: Fall 24, (with honors) Spring 25, Fall 25
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <!-- Interests Section -->
+    <section id="interests" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-gray-900">
+        Interests
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        <span class="px-3.5 py-1.5 rounded-full text-sm bg-gray-100 text-gray-800">Soccer / football</span>
+        <span class="px-3.5 py-1.5 rounded-full text-sm bg-gray-100 text-gray-800">Travel</span>
+        <span class="px-3.5 py-1.5 rounded-full text-sm bg-gray-100 text-gray-800">Financial markets / investing</span>
+      </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <!-- Contact Section -->
+    <section id="contact" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-gray-900">
+        Contact
+      </h2>
+      <div class="space-y-2 text-sm sm:text-base text-gray-700">
+        <p>
+          <span class="font-medium text-gray-900">Location:</span> Sarpsborg, Norway
+        </p>
+        <p>
+          <span class="font-medium text-gray-900">Email:</span> 
+          <a href="mailto:Fredrikmoen04@Icloud.com" class="text-gray-700 underline underline-offset-4 hover:text-gray-900 transition-colors">
+            Fredrikmoen04@Icloud.com
+          </a>
+        </p>
+        <p>
+          <span class="font-medium text-gray-900">LinkedIn:</span> 
+          <a href="https://www.linkedin.com/in/fredrik-moen" target="_blank" rel="noopener noreferrer" class="text-gray-700 underline underline-offset-4 hover:text-gray-900 transition-colors">
+            www.linkedin.com/in/fredrik-moen
+          </a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-gray-100 mt-12">
+    <div class="max-w-3xl mx-auto px-6 py-8 text-center text-xs text-gray-400">
+      &copy; Fredrik Moen
+    </div>
+  </footer>
+
+</body>
+</html>
